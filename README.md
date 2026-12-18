@@ -2,4 +2,14 @@
 
 ## Demo Video
 
-[![Tracking demo](https://i.ytimg.com/vi/RjIzQykQcmQ/hqdefault.jpg)](https://www.youtube.com/watch?v=RjIzQykQcmQ "Tracking demo")
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=RjIzQykQcmQ">
+    <img src="https://i.ytimg.com/vi/RjIzQykQcmQ/hqdefault.jpg" width="720" alt="Tracking demo">
+  </a>
+</p>
+
+## Qualitative Results
+
+<p align="center">
+  <img src="assets/qualitative_results.png" width="900" alt="Qualitative comparison on nighttime UAV tracking">
+</p>
